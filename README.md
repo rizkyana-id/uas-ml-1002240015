@@ -21,7 +21,7 @@ File `requirements-api.txt` menggunakan versi yang di-pin persis untuk menjamin 
 
 1. **Clone Repository**
    ```bash
-   git clone <url-repo-ini>
+   git clone https://github.com/rizkyana-id/uas-ml-1002240015.git
    cd uas-ml-1002240015
    ```
 
