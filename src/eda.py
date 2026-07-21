@@ -58,6 +58,12 @@ def main():
     plt.title('Jumlah Nilai Hilang per Kolom')
     plt.xticks(rotation=45, ha='right')
     plt.ylabel('Jumlah Missing Value')
+    
+    if missing_data.max() == 0:
+        plt.ylim(0, 100)
+        plt.text(len(missing_data)/2 - 0.5, 50, "Data 100% Bersih\n(0 Missing Values)", 
+                 ha='center', va='center', fontsize=20, color='green', alpha=0.5, weight='bold')
+                 
     plt.tight_layout()
     plt.savefig(os.path.join(reports_dir, '02_missing_values.png'))
     plt.close()

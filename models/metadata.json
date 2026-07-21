@@ -1,0 +1,22 @@
+{
+    "target": "Reached.on.Time_Y.N",
+    "features": [
+        "Customer_care_calls",
+        "Customer_rating",
+        "Cost_of_the_Product",
+        "Prior_purchases",
+        "Discount_offered",
+        "Weight_in_gms",
+        "Warehouse_block",
+        "Mode_of_Shipment",
+        "Product_importance",
+        "Gender"
+    ],
+    "best_model": "Random Forest",
+    "best_cv_roc_auc": 0.7383068178700789,
+    "best_params": {
+        "classifier__max_depth": 5,
+        "classifier__min_samples_split": 5,
+        "classifier__n_estimators": 100
+    }
+}
